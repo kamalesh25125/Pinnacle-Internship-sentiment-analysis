@@ -1,4 +1,30 @@
-Sentiment Analysis is a Natural Language Processing (NLP) technique used to determine the sentiment expressed in textual data. The objective of this project is to classify movie reviews as positive or negative using Machine Learning algorithms. A Multinomial Naive Bayes classifier was trained on the IMDb 50K Movie Reviews dataset. Text preprocessing and TF-IDF vectorization techniques were applied to convert textual reviews into numerical features suitable for machine learning. The developed model achieved an accuracy of 85.11% and was integrated into a Streamlit web application for real-time sentiment prediction.
-________________________________________
-This project successfully implemented a Sentiment Analysis system using Machine Learning techniques. The IMDb Movie Reviews dataset was used to train a Multinomial Naive Bayes classifier with TF-IDF feature extraction. The model achieved an accuracy of 85.11% and was deployed using Streamlit for real-time sentiment prediction. The project demonstrates the practical application of Natural Language Processing and Machine Learning in text classification tasks.
-________________________________________
+# IMDb Movie Review Sentiment Analysis
+
+A machine-learning NLP application that classifies IMDb movie reviews as **positive** or **negative**.
+
+## Overview
+Completed as part of the **Pinnacle Labs Data Science Internship**. The project uses the IMDb 50K Movie Reviews dataset to train a Multinomial Naive Bayes classifier. Text preprocessing and TF-IDF feature extraction convert reviews into numerical features for classification.
+
+## Results
+- **Reported accuracy:** 85.11%
+- **Dataset:** IMDb 50K Movie Reviews
+- **Classifier:** Multinomial Naive Bayes
+- **Feature extraction:** TF-IDF
+- **Interactive application:** Streamlit
+
+## Technology
+Python · Scikit-learn · TF-IDF · Multinomial Naive Bayes · Streamlit · NLP
+
+## How it works
+1. A user enters a movie review.
+2. The text is processed and transformed using the TF-IDF representation.
+3. The trained classifier predicts positive or negative sentiment.
+4. The Streamlit interface displays the prediction.
+
+## Internship context
+**Role:** Data Science Intern  
+**Organisation:** Pinnacle Labs  
+**Period:** June 2026 – July 2026
+
+## Notes
+The 85.11% figure is the accuracy reported for this project. Refer to the source code and evaluation setup in the repository for implementation details.
